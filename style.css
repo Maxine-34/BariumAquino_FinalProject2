@@ -1,0 +1,533 @@
+/*Home Page*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body {
+    margin: 0px;
+    font-family: "Nunito", sans-serif; /*Sets the font for the entire website to Montserrat*/
+    background-color: #b1cbcc;
+}
+
+.header-row {
+    display: flex; /*Makes the header a flexbox, letting elements go in a row flexibly*/
+    align-items: center; /*Centers items vertically*/
+    justify-content: center; /*Centers items horizontally*/
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #fffee7;
+}
+
+.logo {
+    width: 130px;
+    height: auto; /*automatically adjusts height of image based on width*/
+    margin-right: 0px;
+    padding-left: 20px;
+    border-radius: 10px;
+}
+
+.logo:hover {
+    transform: scale(1.1); /*Makes logo slightly bigger when hovered over*/
+    transition: all 0.5s;}
+
+.title {
+    flex: 1; /*Determines how much space the title takes up*/
+    text-align: center; /*Centers the title*/
+    margin: 0px;
+    padding: 0px; /*the paddings are to adjust the title to be centered in the website*/
+    padding-bottom: 10px; /*Adds space between the title and navigation bar*/
+    padding-right: 150px; /*Adjusts the title to be centered in the website*/
+    color: #405043;
+    display: block; /*Makes sure the title is on its own line*/
+}
+
+
+h1 {
+    text-align: center; /*Centers all h1 headers*/
+    padding: 20px; /*Gives a padding of 20px to all h1*/
+}
+
+nav ul{
+    list-style-type: none; /*Removes the bullet points from the list*/
+    background-color: rgb(61, 61, 61); /*background color of the navigation bar in RGB*/
+    overflow: hidden; /*Makes sure the content is in the navigation bar*/
+    background-color: #405f46;
+    padding: 0;
+    margin: 0;
+    border-radius: 2px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none; /*Removes the underline from the links*/
+    font-size: large ; /*Makes font size of links large*/;
+    padding: 5px;
+    padding-left: 25px;
+    padding-right: 25px;
+    margin: 5px;
+    display: block; /*Makes the entire area of the list item clickable*/
+}
+
+nav li:hover{
+    background-color: #293a2c; /*When hovering over the buttons, the background color changes to a darker color*/
+    transform: scale(1.3);
+    transition: all 1s;
+}
+
+nav li{
+    float: left;
+    text-align: center;
+    margin: auto;
+    width: 24.7%;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+
+.header {
+    text-align: left; /*Aligns the text to the left*/
+    font-size: 40px;
+    background-image: url(media/lifeland.jpg); /*Sets background image of header to the linked image*/
+    background-size: cover; /*Makes sure the background image covers the header and does not repeat*/
+    padding: 260px; /*Adjusts the size of the header*/
+    margin: 0px;
+    filter: brightness(90%);
+}
+
+.header span {
+    color: #ff8855;
+    display: inline-block; /*Makes sure span is like an inline element but allows padding and margin*/
+    margin-top: 0px;
+    margin-left: 0px;
+    position: absolute; /*Removes span from normal document flow*/
+    top: 140px; /*top and left positions the span accordingly*/
+    left: 100px;
+    
+}
+
+.divider {
+    display: flex; /*Makes the divider a flexbox*/
+    background-color: #405f46; /*Changes the color of divider*/
+    flex: 1; /*Makes divider take up the whole width of the page*/
+    height: 30px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.img-ref {
+    float: left; /*Moves or floats image to the left of the paragraph*/
+    width: 65%; /*Sets width of image to 65% of original image size*/
+    background-color: #b1cbcc;
+    margin: 0px;
+    margin-right: 10px;
+    padding: 20px; /*Line 100 and 101 gives space between the image and paragraph*/
+    border-right: 3px dotted #405043;
+    border-bottom: 3px dotted #405043; /*Line 102 and 103 adds a dotted border to the right and bottom of the image*/
+    border-radius: 8px;
+}
+
+#p1-container {
+    background-color: #e5f2d9; /*Changes background color of the first paragraph section*/
+    margin: 0px;
+    padding: 0px;
+}
+
+.bg-header {
+    text-align: center;
+    background-color: #e5f2d9; /*Changes background color of the container h1 is in*/
+    color: #db622e; /*Changes font color of h1*/
+    margin: 0px;
+    padding: 10px; /*Adds padding to the container h1 is in*/
+}
+
+.background {
+    margin: auto; /*Centers the background section along with padding: auto*/
+    width: 93.6%;
+    background-color: #e5f2d9;
+    padding: 30px;
+    margin: 0;
+}
+
+.p1 {
+    text-align: center ; /*Centers the first paragraph*/
+    padding: 10px;
+    padding-bottom: 5px;
+    margin: 10px;
+    margin-bottom: 15px; /*Line 122-125 adds space between the paragraph and the image*/
+}
+
+.content {
+    clear: both;
+    display: flex; /*Makes content section a flexbox*/
+    flex-direction: column; /*Makes content section a column flexbox, arranging contents into a column*/
+    justify-content: flex-end; /*Aligns items to the bottom of the content section*/
+}
+
+.content h1 {
+    color: #db622e; /*Changes color of h1 in content section*/
+    margin: 10px;
+    padding: 10px; /*Lines 152-153 adds a margin and padding to give space between h1 and paragraph*/
+}
+
+.sides2 {
+    background-color: #e5f2d9; /*Changes the color of the sides*/
+    display: flex; /*Makes the sides2 a flexbox so the element acts as a "border" for the page*/
+    height: auto; /*Automatically adjusts height of sides2 to match the length of paragraph*/
+}
+
+.advocacy2 {
+    overflow: hidden;
+    margin: auto; /*Centers the advocacy2 section along with padding: auto*/
+    width: 93.6%;
+    background-color: #e5f2d9;
+    
+}
+
+.advocacy2 p {
+    margin: auto;
+    width: 90%;
+    background-color: #e5f2d9;
+    padding: 20px;
+}
+
+.sides2 h1 {
+    background-color: #405f46; /*Changes background color of h1 in sides2 section*/
+    color: white; /*Changes font color of h1 in sides2 section*/
+    border: 3px dotted #fffee7; /*Adds a dotted border around h1 in sides2 section*/
+}
+
+
+.advocacy {
+    float: left; /*Moves or floats advocacy images to the left, letting them go side by side*/
+    width: 320px;
+    height: 200px;
+    padding: 30px;
+    background-color: #b1cbcc; /*Changes background color of advocacy section*/
+    margin: 3.3%;
+    border-radius: 7px;
+}
+
+
+.advocacy2 h1 {
+    background-color: #405f46;
+    color: white; /*Changes font color of advocacy2 section when it is the only child element*/
+}
+
+.advocacy:hover {
+    transform: scale(1.1); /*Makes advocacy images slightly bigger when hovered over*/
+    background-color: #e5f2d9;
+    transition: all 1s;
+}
+
+.advocacy2 h1:hover {
+    color: #db622e;
+    transition: all 1s;
+}
+
+.projects {
+    background-color: #fffee7;
+    overflow: hidden; /* clearfix for floated children */
+}
+
+.projects img {
+    float: left;
+    width: 350px;
+    height: 550px;
+    background-color: #b1cbcc;
+    padding: 0 25px 0 25px;
+    margin: 0;
+}
+
+.projects img:last-child {
+    position: absolute;
+    top:  172.5%;
+    left: 73.7%;
+    float: right;
+    width: 350px;
+    height: 550px;
+    margin: 0px;
+}
+
+.projects p {
+    float: both;
+    margin: 3%;
+    padding-right: 30%;
+}
+
+
+
+#index_footer {
+    margin: 0px;
+    padding: 20px;
+    padding-top: 10px;
+    padding-bottom: 8px;
+    color: white; /*Changes text color to white*/
+    background-color: #405f46;
+    word-break: break-all; /*Allows long links to break into the next line*/
+}
+
+
+
+/*About Us Page*/
+
+.img {
+    margin: 0px;
+    height: auto; /*automatically adjusts height of image*/
+    object-fit: cover; /*Makes image cover the area without stretching or distorting*/
+    width: 100%; /*Sets image width to 100% of container*/
+    max-width: 100%; /*Makes sure image does not exceed container width*/
+}
+
+.aboutme {
+    display: flex; /*Makes the aboutme section a flexbox*/
+    align-items: center; /*Centers items vertically*/
+    justify-content: center; /*Centers items horizontally*/
+    margin: 30px;
+    border-bottom: 5px dashed #b1cbcc; /*Adds a dashed border at the bottom with size of 5px*/
+    background-color: #e5f2d9; /*Changes background color of About Me Section only to a specific color*/
+    margin: 0px;
+}
+
+.img2 {
+    float: left; /*Moves or floats image to the left, letting the paragraph go to the right*/
+    width: 350px; /*Sets width of image to 350px*/
+    padding: 30px;
+    background-color: #b1cbcc; /*Changes background color of the image according to the space given by padding*/
+    border: 5px dashed #405043; /*Adds a dashed border around the image*/
+}
+
+.p5 {
+    text-align: center; /*Centers the paragraph in the About Me section*/
+    margin: 20px;
+    padding-left: 30px;
+    padding-right: 30px; /*Lines 249-251 adds space between the paragraph and the image*/
+}
+
+.featart {
+    background-color: #fffee7; /*Changes background color of the featured articles section*/
+}
+
+.h2-link {
+    text-align: center; /*Centers the header in the featured articles section*/
+    margin: 0px; /*Removes default margin of h2*/
+    padding-top: 20px;
+    padding-bottom: 10px; /*Lines 261-262 adds space between the header and the featured articles*/
+}
+.links {
+    display: flex; /*Makes the links a flexbox, putting all links on the same line*/
+    justify-content: center; /*Centers the links in the featured articles section*/
+    padding: 10px;
+    margin: 10px;
+}
+
+.featlink {
+    flex: 1;
+    border: 15px groove #405f46; /*Adds a grooved border around the featured articles section*/
+    background-color: #b1cbcc; /*Changes background color of the featured articles section*/
+    margin: 20px;
+    padding: 50px;
+}
+
+.featlink h4 {
+    text-align: center; /*Centers the header in the featured articles section*/
+    color: #405043; /*Changes color of the header in the featured articles section*/
+}
+
+.featlink p {
+    text-align: center; /*Centers the paragraph in the featured articles section*/
+    color: #405043; /*Changes color of the paragraph in the featured articles section*/
+}
+
+.footer2 {
+    display: flex; /*Makes the footer a flexbox*/
+    background-color: #405f46;
+    color: white;
+    text-align: center; /*Centers the text in the footer*/
+    padding: 10px; /*Adds padding and spaces out the text*/
+    margin: 0px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+.contact {
+    text-align: left; /*Aligns the contact section to the left*/
+    margin: 10px;
+    padding: 10px;
+}
+
+.contact h1 {
+    text-align: left; /*Aligns the header to the left*/
+}
+
+form {
+    display: flex; /*Makes the form a flexbox*/
+    flex-direction: column; /*Turns the flexbox into a column*/
+}
+
+.refs {
+    padding: auto; /*Centers the references along with margin: auto*/
+    margin: auto;
+    font-size: 11px; /*Makes the font size smaller for references*/
+}
+
+#ref-li {
+    padding-bottom: 8px; /*Spaces out the references*/
+}
+
+article {
+    margin: auto;
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    background-color: #e5f2d9;
+}
+
+
+
+/*2nd Quarter Part*/
+
+/*News Page*/
+.enhance {
+    background: url('media/enhancer.avif') no-repeat -63px -49px; /*chooses the sprite image by moving its coordinates*/
+    width: 90px;
+    height: 90px;
+    border-radius: 60%;
+    position: relative;
+    right: 80px;
+}
+
+#news {
+    margin: auto;
+    width: 85%;
+    background-color: #e5f2d9;
+    padding: 20px;
+}
+
+#news h1 {
+    background-color: #405f46;
+    color: white;
+    justify-content: left;
+    margin-right: 60%;
+}
+
+#news h1:hover {
+    color: #db622e;
+    transform: translate(70%, 0px); /*When hovered over, the header moves to the right by 70% of its width*/
+    transition: all 2s; /*the transformation happens over a duration of 2 seconds*/
+}
+article a {
+    text-decoration: none;
+    color: black;
+}
+
+article a:active {
+    color: #ff8855; /*When actively being clicked, the text changes into the color*/
+}
+article a:visited {
+    color: #db622e; /*After the site has been visited/link has been clicked, the text changes into the color*/
+}
+.headline1 {
+    background-color: #fffee7;
+    margin: 20px;
+    padding-bottom: 55px;
+}
+
+.headline1 img {
+    width: 60%;
+    
+}
+
+.headline2 {
+    background-color: #fffee7;
+    margin: 20px;
+    position: relative; /*moves headline2 relative to its normal position, moving next to headline1*/
+    left: 640px;
+    bottom: 371px;
+}
+
+
+#news_footer {
+    margin: 0;
+    padding: 20px;
+    clear: both; /*clears both of the footer's side so it doesnt go in line with headline2*/
+    color: white; /*Changes text color to white*/
+    background-color: #405f46;
+    
+}
+
+
+
+/*Action Page*/
+
+.before {
+    float: left;
+}
+.before p {
+    margin-right: 50%;
+    padding: 20px;
+    background-color: #fffee7;
+}
+
+.before p:last-of-type {
+    position: relative;
+    left: 60%;
+    text-align: center;
+}
+.before img {
+    width: 750px;
+    height: 750px;
+    position: relative;
+    bottom: 214px;
+}
+
+.before img:hover {
+    transform: translate(105%, 0);
+    transition: all 1s;
+}
+
+.after {
+    float: left;
+}
+
+.after p {
+    padding: 20px;
+    margin-left: 50%;
+    position: relative;
+    bottom: 500px;
+    background-color: #fffee7;
+}
+
+.advice {
+    clear: both;
+}
+
+
+.helping li {
+    float: left;
+    list-style-type: none;
+    background-color: #e5f2d9;
+    padding:40px;
+    margin: 50px;
+    width: 20%;
+    border-radius: 10px;
+}
+
+.facebook {
+    background: url('media/socmedia.avif') no-repeat -61px -35px; /*chooses the sprite image by moving its coordinates*/
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    clear: both;
+    position: relative;
+    left: 45%;
+    top: 310px;
+}
+
+.instagram {
+    background: url('media/socmedia.avif') no-repeat -265px -54px; /*chooses the sprite image by moving its coordinates*/
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    position: relative;
+    left: 55%;
+    top: 200px;
+
+}
